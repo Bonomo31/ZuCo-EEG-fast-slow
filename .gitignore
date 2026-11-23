@@ -1,0 +1,55 @@
+# File generati da Python
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.pytest_cache/
+
+# Ambienti e configurazioni riservate
+.venv/
+.env
+.env.*
+
+# File di sistema ed editor
+.DS_Store
+.ipynb_checkpoints/
+.antigravitycli/
+
+# Dataset e materiali
+scripts/
+task_materials/
+answers/
+/task1- SR/
+/task2 - NR/
+/task3 - TSR/
+ZuCo2.0/
+*.mat
+*.fif
+*.pkl
+
+# Download temporanei
+.zuco-download*
+*.zuco.part
+*.zuco.part.json
+
+# Esperimenti, archivio, log e pesi
+/runs/
+/archive/
+wandb/
+lightning_logs/
+*.log
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.hdf5
+*.npy
+*.npz
+*.before_*
+
+# CSV esclusi, tranne mappe e report selezionati
+*.csv
+!/metadata/**/*.csv
+!/reports/**/*.csv
