@@ -1,0 +1,7 @@
+dataset,validation,task,model,source,complete_splits,expected_splits,complete,unique_test_subjects,test_observations,balanced_accuracy_mean,balanced_accuracy_sd_descriptive,accuracy_mean,auc_mean,f1_weighted_mean,balanced_accuracy_reference_LOSO_mean,auc_reference_LOSO_mean,label_changes_vs_LOSO
+zuco1,random,SR,RatioWaveNet_RDWT_ZuCo,eeg,10,10,True,11,40,0.4916666666666666,0.20203440606631312,0.55,0.6083333333333333,0.5076190476190476,0.475,0.475,3
+zuco1,random,SR,RatioWaveNet_RDWT_ZuCo,noise,10,10,True,11,40,0.5,0.0,0.525,0.4583333333333333,0.3719047619047619,0.5,0.5,3
+zuco1,random,NR,RatioWaveNet_RDWT_ZuCo,eeg,10,10,True,11,40,0.4583333333333333,0.19344983718311276,0.475,0.475,0.42333333333333334,0.525,0.575,4
+zuco1,random,NR,RatioWaveNet_RDWT_ZuCo,noise,10,10,True,11,40,0.525,0.07905694150420949,0.525,0.35,0.38857142857142857,0.525,0.4,4
+zuco1,random,TSR,RatioWaveNet_RDWT_ZuCo,eeg,10,10,True,11,40,0.425,0.17324962366125196,0.45,0.35,0.39333333333333337,0.45,0.325,2
+zuco1,random,TSR,RatioWaveNet_RDWT_ZuCo,noise,10,10,True,11,40,0.5166666666666667,0.05270462766947298,0.525,0.6083333333333333,0.380952380952381,0.525,0.575,2

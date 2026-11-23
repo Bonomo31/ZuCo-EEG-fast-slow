@@ -1,0 +1,13 @@
+Subject,valid_texts,rejected
+ZAB,347,"{""invalid_eeg"": 18, ""repeated_text_all_occurrences"": 42}"
+ZDM,346,"{""repeated_text_all_occurrences"": 42, ""invalid_eeg"": 19}"
+ZDN,364,"{""repeated_text_all_occurrences"": 42, ""invalid_eeg"": 1}"
+ZGW,321,"{""repeated_text_all_occurrences"": 42, ""invalid_eeg"": 44}"
+ZJM,365,"{""repeated_text_all_occurrences"": 42}"
+ZJN,357,"{""repeated_text_all_occurrences"": 42, ""invalid_eeg"": 8}"
+ZJS,320,"{""repeated_text_all_occurrences"": 42, ""invalid_eeg"": 45}"
+ZKB,264,"{""invalid_eeg"": 19, ""repeated_text_all_occurrences"": 124}"
+ZKH,340,"{""repeated_text_all_occurrences"": 42, ""invalid_eeg"": 25}"
+ZKW,364,"{""repeated_text_all_occurrences"": 42, ""invalid_eeg"": 1}"
+ZMG,358,"{""repeated_text_all_occurrences"": 42, ""invalid_eeg"": 7}"
+ZPH,258,"{""repeated_text_all_occurrences"": 42, ""invalid_eeg"": 107}"

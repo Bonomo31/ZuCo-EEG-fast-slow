@@ -1,0 +1,10 @@
+model,status,parameters,reason
+EEGNet,ready,3010.0,
+EEGConformer,ready,566226.0,
+EEGGCN,not_ready,,ValueError: Manca il grafo ottenuto dalle coordinate verificate dei canali.
+EEG_GCN,not_ready,,ValueError: Manca il grafo ottenuto dalle coordinate verificate dei canali.
+EEG_GCN_v2,not_ready,,ValueError: Manca il grafo ottenuto dalle coordinate verificate dei canali.
+EEG_GCN_v3,not_ready,,ValueError: Manca il grafo ottenuto dalle coordinate verificate dei canali.
+EEG_GCN_v4,not_ready,,ValueError: Manca il grafo ottenuto dalle coordinate verificate dei canali.
+BrainFormer,not_ready,,ValueError: Manca il grafo ottenuto dalle coordinate verificate dei canali.
+TCFormer,ready,129188.0,

@@ -1,0 +1,13 @@
+Subject,valid_texts,rejected
+ZAB,295,"{""invalid_eeg"": 5}"
+ZDM,289,"{""invalid_eeg"": 11}"
+ZDN,297,"{""invalid_eeg"": 3}"
+ZGW,281,"{""invalid_eeg"": 19}"
+ZJM,256,"{""invalid_eeg"": 44}"
+ZJN,294,"{""invalid_eeg"": 6}"
+ZJS,214,"{""invalid_eeg"": 86}"
+ZKB,297,"{""invalid_eeg"": 3}"
+ZKH,294,"{""invalid_eeg"": 6}"
+ZKW,296,"{""invalid_eeg"": 4}"
+ZMG,285,"{""invalid_eeg"": 15}"
+ZPH,247,"{""invalid_eeg"": 53}"

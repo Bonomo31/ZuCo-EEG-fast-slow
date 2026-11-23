@@ -1,0 +1,2 @@
+task,model,source,accuracy,f1_weighted,cohen_kappa,entropy_mean_nats,entropy_std_subjects_nats,balanced_accuracy,auc,f1_fast,correct_subjects,n_subjects,baseline_balanced_accuracy,confusion_matrix
+NR,TCFormer,noise,0.3333333333333333,0.3333333333333333,-0.33333333333333326,0.6929930073993031,0.00019959077643410937,0.3333333333333333,0.3209876543209877,0.3333333333333333,6,18,0.5,"[[3, 6], [6, 3]]"
