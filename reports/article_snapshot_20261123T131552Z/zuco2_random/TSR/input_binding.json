@@ -1,0 +1,300 @@
+{
+  "inputs": {
+    "config_sha256": "6cca8fa78d350bb2db3bb3537bb11e2a036c673338ec00e90d7f12fb69be5555",
+    "manifest_sha256": "5659452e40cf7722c824585a5e87af0d14a1611d62959dc48a8b3463c8a1ca35",
+    "profiles_sha256": "d10e3343b2042aeb009bc42c9df85ab5d96a1d591c0a2fb5f546e1015d8a9f33",
+    "windows_completion_sha256": {
+      "YAC": "bc9006935fee669ff7203d0bdcb25cb9239fc2b1672d1524276c6ebd3cb195d9",
+      "YAG": "c1372322eb9d9b59a34df9729d3985e32dfd4e048aa7d61e1eab7577196bb78f",
+      "YAK": "d2c8495c99e4e22ba546b9fb06204c67c38739a53cd188184367a4c40a76f353",
+      "YDG": "301b679057d7dba7eb996b9abbf11c1dbb9e7cfab012638a08e93c9ad8325f9b",
+      "YDR": "f604779aa3336e8a899a1822e577673469bb595326594627a59f724c5ebe52ca",
+      "YFR": "11543f03c053a1f7fa1ac3bc986fe59c9d6fc15e73bc099653d36c2bc2e7360f",
+      "YFS": "012e27e70b9e4048b720d9f3819ce542935c98801f6d89678bbfd8835311304d",
+      "YHS": "afe645fb75d645738a965d67163aef4c3d9ec7d591f985e14e3d51ed1363d9f5",
+      "YIS": "3dc4ad4953e2da656976e736313e7cf21a6a2b7f5d7875e7525b94199c8ccd8a",
+      "YLS": "e3dc0e24ddcec55184bd9d174007264868ed1739c982b20e8e82e9f1615eb809",
+      "YMD": "76456625cafb5a41098ac02c1ad0980c90182943ed7e295ad366c0a02e4026d0",
+      "YMS": "b1937a17cc3c410a57031e98e63aaafca518cb4e082b37a8afeef0e3c6e3070c",
+      "YRH": "dde03ea92643efb3a34a2e3e5b7a6fb612a1a71ab64e78465c002bc780f515db",
+      "YRK": "9437f275c26ad61343b4173f39dbe74bc923794687f63bdbe44c269c3ef3bc62",
+      "YRP": "76a7fd6e0bf065cff0263353304d8ccdb7846397fb7d82dc18f7146284b16673",
+      "YSD": "f1e3274c7586ba1edd5a65ad7fbe6cb05d6a967c486bebb0c6121799471d2aff",
+      "YSL": "874c0b7b02ae4c0eb74883aefb9948ee6818f384432763e3bda3d0820b583803",
+      "YTL": "0f9fc8970ad9147f1da99da1f17014491c184d5a55c853f9b4214b11d08f1386"
+    }
+  },
+  "graph_sha256": "68da539c8e094411ee0abad5c9e0ac49ce668d2e3bc593e607a8c790996c1fbf",
+  "plan": [
+    {
+      "split": 1,
+      "allocation_attempt": 1,
+      "train_subjects": [
+        "YAC",
+        "YAG",
+        "YAK",
+        "YDG",
+        "YDR",
+        "YHS",
+        "YIS",
+        "YMD",
+        "YMS",
+        "YRP",
+        "YSD",
+        "YSL"
+      ],
+      "test_subjects": [
+        "YFR",
+        "YFS",
+        "YLS",
+        "YRH",
+        "YRK",
+        "YTL"
+      ],
+      "threshold_wpm": 285.57812626749967
+    },
+    {
+      "split": 2,
+      "allocation_attempt": 2,
+      "train_subjects": [
+        "YAC",
+        "YAG",
+        "YDR",
+        "YFS",
+        "YHS",
+        "YLS",
+        "YMD",
+        "YMS",
+        "YRP",
+        "YSD",
+        "YSL",
+        "YTL"
+      ],
+      "test_subjects": [
+        "YAK",
+        "YDG",
+        "YFR",
+        "YIS",
+        "YRH",
+        "YRK"
+      ],
+      "threshold_wpm": 323.9085669828636
+    },
+    {
+      "split": 3,
+      "allocation_attempt": 3,
+      "train_subjects": [
+        "YAC",
+        "YAK",
+        "YDG",
+        "YFS",
+        "YIS",
+        "YLS",
+        "YMS",
+        "YRH",
+        "YRK",
+        "YRP",
+        "YSD",
+        "YSL"
+      ],
+      "test_subjects": [
+        "YAG",
+        "YDR",
+        "YFR",
+        "YHS",
+        "YMD",
+        "YTL"
+      ],
+      "threshold_wpm": 282.2624819088294
+    },
+    {
+      "split": 4,
+      "allocation_attempt": 4,
+      "train_subjects": [
+        "YAG",
+        "YAK",
+        "YDR",
+        "YFR",
+        "YHS",
+        "YIS",
+        "YLS",
+        "YMD",
+        "YMS",
+        "YRH",
+        "YRP",
+        "YSD"
+      ],
+      "test_subjects": [
+        "YAC",
+        "YDG",
+        "YFS",
+        "YRK",
+        "YSL",
+        "YTL"
+      ],
+      "threshold_wpm": 278.62669151135276
+    },
+    {
+      "split": 5,
+      "allocation_attempt": 5,
+      "train_subjects": [
+        "YAG",
+        "YDG",
+        "YDR",
+        "YFR",
+        "YFS",
+        "YHS",
+        "YIS",
+        "YLS",
+        "YMD",
+        "YRK",
+        "YRP",
+        "YSD"
+      ],
+      "test_subjects": [
+        "YAC",
+        "YAK",
+        "YMS",
+        "YRH",
+        "YSL",
+        "YTL"
+      ],
+      "threshold_wpm": 281.94233587002304
+    },
+    {
+      "split": 6,
+      "allocation_attempt": 6,
+      "train_subjects": [
+        "YAC",
+        "YAG",
+        "YDG",
+        "YDR",
+        "YFR",
+        "YFS",
+        "YHS",
+        "YLS",
+        "YMD",
+        "YRH",
+        "YSD",
+        "YSL"
+      ],
+      "test_subjects": [
+        "YAK",
+        "YIS",
+        "YMS",
+        "YRK",
+        "YRP",
+        "YTL"
+      ],
+      "threshold_wpm": 282.2624819088294
+    },
+    {
+      "split": 7,
+      "allocation_attempt": 7,
+      "train_subjects": [
+        "YAC",
+        "YAG",
+        "YDG",
+        "YDR",
+        "YFR",
+        "YHS",
+        "YIS",
+        "YLS",
+        "YMS",
+        "YRP",
+        "YSL",
+        "YTL"
+      ],
+      "test_subjects": [
+        "YAK",
+        "YFS",
+        "YMD",
+        "YRH",
+        "YRK",
+        "YSD"
+      ],
+      "threshold_wpm": 285.57812626749967
+    },
+    {
+      "split": 8,
+      "allocation_attempt": 8,
+      "train_subjects": [
+        "YAG",
+        "YAK",
+        "YDG",
+        "YDR",
+        "YFR",
+        "YFS",
+        "YHS",
+        "YIS",
+        "YMD",
+        "YRK",
+        "YSL",
+        "YTL"
+      ],
+      "test_subjects": [
+        "YAC",
+        "YLS",
+        "YMS",
+        "YRH",
+        "YRP",
+        "YSD"
+      ],
+      "threshold_wpm": 281.94233587002304
+    },
+    {
+      "split": 9,
+      "allocation_attempt": 9,
+      "train_subjects": [
+        "YAC",
+        "YAG",
+        "YDG",
+        "YDR",
+        "YIS",
+        "YLS",
+        "YMD",
+        "YMS",
+        "YRK",
+        "YRP",
+        "YSD",
+        "YTL"
+      ],
+      "test_subjects": [
+        "YAK",
+        "YFR",
+        "YFS",
+        "YHS",
+        "YRH",
+        "YSL"
+      ],
+      "threshold_wpm": 285.57812626749967
+    },
+    {
+      "split": 10,
+      "allocation_attempt": 10,
+      "train_subjects": [
+        "YAG",
+        "YAK",
+        "YDR",
+        "YFR",
+        "YHS",
+        "YIS",
+        "YLS",
+        "YMS",
+        "YRH",
+        "YRK",
+        "YSD",
+        "YSL"
+      ],
+      "test_subjects": [
+        "YAC",
+        "YDG",
+        "YFS",
+        "YMD",
+        "YRP",
+        "YTL"
+      ],
+      "threshold_wpm": 278.62669151135276
+    }
+  ]
+}

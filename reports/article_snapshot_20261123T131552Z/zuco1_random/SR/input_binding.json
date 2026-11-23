@@ -1,0 +1,271 @@
+{
+  "inputs": {
+    "config_sha256": "dc1b72cd8a9b1afa4ea011830e5248431bff9fdf7300d9f0cd9ac96ac9d6e0e6",
+    "whole_protocol_sha256": "fc824dd9521aa48c6a13f457f0dd2338f7cb000f86d2bcfe022163d3df91b129",
+    "manifest_sha256": "69cb5c3c8753011e6114158844511a0a0f140b006597e2cb7dc05a39223c70e1",
+    "profiles_sha256": "e07bac95bf095edd043f81b22791f4049d2a9d6f66cdbaec656c933fdf3faac5",
+    "subjects": {
+      "ZAB": {
+        "compact_sha256": "9e5165e338e36ad49696ba57f1eb8e951b68c3f61e087c2ebe03cf43851d400c",
+        "whole_completion_sha256": "2b4839d15beec912ee298ef8e5ac53579287ae8133c7f81dcdcaec7f003354cd"
+      },
+      "ZDM": {
+        "compact_sha256": "4227a60feeb77c8c020c0ff5dd35789db8f0d9a2cf62d2b1db072776aabe0465",
+        "whole_completion_sha256": "757986945030a821bb1869f4694bf8570beb3e0efe84b4544efd16852717c3ac"
+      },
+      "ZDN": {
+        "compact_sha256": "fc1638ed401be4cd886844a54f4ee07bef956eea6bc931bd25e24f8bffe37c7d",
+        "whole_completion_sha256": "a5506add8b3ac13141470d1280e9412dd702f06a980f18601c1e945846791655"
+      },
+      "ZGW": {
+        "compact_sha256": "189ad4f8420be1a08ab9519e5e854dd02e44fd6f9e4fbe8587fca4c0c09a733c",
+        "whole_completion_sha256": "9404c5f4dfaaeeb257490bbda10a6a1861e13cad33f8f5e81bba7514afe64609"
+      },
+      "ZJM": {
+        "compact_sha256": "f81851f46d5fb62fe646765d3ccc8accee8e17750c1b0159345db7ddb6796ac5",
+        "whole_completion_sha256": "76b0b834042f048e7919a9619ea7b99fbff759fc1302f3ac182665bfbe227732"
+      },
+      "ZJN": {
+        "compact_sha256": "6bac6d7eec7d368ff8918ba957ddc9133b618926447dffdf6efd449a81b11a67",
+        "whole_completion_sha256": "7beccbf4b13037a19090b9e04d5063e5799dcf7341bb50b19fcb9601f61c9f67"
+      },
+      "ZJS": {
+        "compact_sha256": "33fdcdf594d251ae4dd955105b907d6fee4f9670acd2d6f30acbd558b7bc1e32",
+        "whole_completion_sha256": "20d9db5186e8b2413952604877b8007107d09825185397c29a251e688e708863"
+      },
+      "ZKB": {
+        "compact_sha256": "c33beabb1bccac8c1a412521f2a352ca657ae4101a325eed5f0b3f10c03f81bb",
+        "whole_completion_sha256": "5241fbb9af39bfa8c05a886a37d8a648f63d586f471c0083b675d0bcaee903d4"
+      },
+      "ZKH": {
+        "compact_sha256": "fc22b7e4f30ec10d759efd49a85ed3e29f4e2e165283c1933593c9485ec1c23c",
+        "whole_completion_sha256": "5c921170af499d453915ee080e94417622b31d3d248781ca5d9b0c50321451f5"
+      },
+      "ZKW": {
+        "compact_sha256": "5de1fbe103c3766dd685e2e15cb87247956529928db743948cd873d2a100f263",
+        "whole_completion_sha256": "840e6656ec0886f4bc02ee4d6aaac64530fcba37acf57b382f0189c4c65d1e06"
+      },
+      "ZMG": {
+        "compact_sha256": "6fa198fbaca726ec823e62b76c824bdc9e310ecbebe1482a7d1c5078f466acc6",
+        "whole_completion_sha256": "acb5bd218973d00fbc64089807f6ccd430c637cce6810fc8fccf94fe086c0c11"
+      },
+      "ZPH": {
+        "compact_sha256": "7100faba654330221336789a8a034fa566538244cc82df995b70d863b2fd77f3",
+        "whole_completion_sha256": "68eb43c27bdf4188f5b4ddaca196b821f9b6b3a2e41c40eb298c76abe9a50386"
+      }
+    }
+  },
+  "graph_sha256": "68da539c8e094411ee0abad5c9e0ac49ce668d2e3bc593e607a8c790996c1fbf",
+  "plan": [
+    {
+      "split": 1,
+      "allocation_attempt": 1,
+      "train_subjects": [
+        "ZAB",
+        "ZDM",
+        "ZDN",
+        "ZGW",
+        "ZJM",
+        "ZJN",
+        "ZJS",
+        "ZKW"
+      ],
+      "test_subjects": [
+        "ZKB",
+        "ZKH",
+        "ZMG",
+        "ZPH"
+      ],
+      "threshold_wpm": 190.63886860231432
+    },
+    {
+      "split": 2,
+      "allocation_attempt": 2,
+      "train_subjects": [
+        "ZAB",
+        "ZDN",
+        "ZGW",
+        "ZJN",
+        "ZKH",
+        "ZKW",
+        "ZMG",
+        "ZPH"
+      ],
+      "test_subjects": [
+        "ZDM",
+        "ZJM",
+        "ZJS",
+        "ZKB"
+      ],
+      "threshold_wpm": 203.90725807604858
+    },
+    {
+      "split": 3,
+      "allocation_attempt": 3,
+      "train_subjects": [
+        "ZDM",
+        "ZGW",
+        "ZJM",
+        "ZJS",
+        "ZKB",
+        "ZKH",
+        "ZMG",
+        "ZPH"
+      ],
+      "test_subjects": [
+        "ZAB",
+        "ZDN",
+        "ZJN",
+        "ZKW"
+      ],
+      "threshold_wpm": 209.9442268234102
+    },
+    {
+      "split": 4,
+      "allocation_attempt": 4,
+      "train_subjects": [
+        "ZAB",
+        "ZDM",
+        "ZDN",
+        "ZGW",
+        "ZJN",
+        "ZKB",
+        "ZKW",
+        "ZPH"
+      ],
+      "test_subjects": [
+        "ZJM",
+        "ZJS",
+        "ZKH",
+        "ZMG"
+      ],
+      "threshold_wpm": 200.4489678650216
+    },
+    {
+      "split": 5,
+      "allocation_attempt": 5,
+      "train_subjects": [
+        "ZAB",
+        "ZDN",
+        "ZGW",
+        "ZJM",
+        "ZJN",
+        "ZKW",
+        "ZMG",
+        "ZPH"
+      ],
+      "test_subjects": [
+        "ZDM",
+        "ZJS",
+        "ZKB",
+        "ZKH"
+      ],
+      "threshold_wpm": 190.63886860231432
+    },
+    {
+      "split": 6,
+      "allocation_attempt": 6,
+      "train_subjects": [
+        "ZAB",
+        "ZDM",
+        "ZDN",
+        "ZGW",
+        "ZJN",
+        "ZJS",
+        "ZKB",
+        "ZKW"
+      ],
+      "test_subjects": [
+        "ZJM",
+        "ZKH",
+        "ZMG",
+        "ZPH"
+      ],
+      "threshold_wpm": 200.4489678650216
+    },
+    {
+      "split": 7,
+      "allocation_attempt": 7,
+      "train_subjects": [
+        "ZDM",
+        "ZDN",
+        "ZGW",
+        "ZJM",
+        "ZKB",
+        "ZKW",
+        "ZMG",
+        "ZPH"
+      ],
+      "test_subjects": [
+        "ZAB",
+        "ZJN",
+        "ZJS",
+        "ZKH"
+      ],
+      "threshold_wpm": 206.4859366123832
+    },
+    {
+      "split": 8,
+      "allocation_attempt": 8,
+      "train_subjects": [
+        "ZAB",
+        "ZDM",
+        "ZGW",
+        "ZJM",
+        "ZJS",
+        "ZKB",
+        "ZKW",
+        "ZMG"
+      ],
+      "test_subjects": [
+        "ZDN",
+        "ZJN",
+        "ZKH",
+        "ZPH"
+      ],
+      "threshold_wpm": 200.4489678650216
+    },
+    {
+      "split": 9,
+      "allocation_attempt": 9,
+      "train_subjects": [
+        "ZAB",
+        "ZDM",
+        "ZGW",
+        "ZJM",
+        "ZJN",
+        "ZJS",
+        "ZKW",
+        "ZPH"
+      ],
+      "test_subjects": [
+        "ZDN",
+        "ZKB",
+        "ZKH",
+        "ZMG"
+      ],
+      "threshold_wpm": 190.63886860231432
+    },
+    {
+      "split": 10,
+      "allocation_attempt": 10,
+      "train_subjects": [
+        "ZAB",
+        "ZGW",
+        "ZJM",
+        "ZJN",
+        "ZJS",
+        "ZKH",
+        "ZMG",
+        "ZPH"
+      ],
+      "test_subjects": [
+        "ZDM",
+        "ZDN",
+        "ZKB",
+        "ZKW"
+      ],
+      "threshold_wpm": 203.90725807604858
+    }
+  ]
+}

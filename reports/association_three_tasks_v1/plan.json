@@ -1,0 +1,15 @@
+{
+  "driver_sha256": "b630263a3b1d3086927dbd1fec385defca9d084607da2314f7fc54b543eac7c9",
+  "analysis_sha256": "47d679371dbdadd9e31b6f71ea7cc0468e99eb523dc19adfa58625c8400c1457",
+  "tasks": [
+    "NR",
+    "SR",
+    "TSR"
+  ],
+  "cohort": "12 ZuCo1 readers",
+  "question_A": "between-reader band-WPM correlations",
+  "question_B": "within-reader beta/theta/alpha relation with logWPM, reader and text fixed effects",
+  "question_C": "fixed cohort-relative labels, ridge alpha1, all36 balanced pairs and924 label assignments",
+  "family": "Holm separately over all requested tasks for between, within and classification families",
+  "limitations": "Exploratory, same people across tasks, not external replication; relative power not activation"
+}

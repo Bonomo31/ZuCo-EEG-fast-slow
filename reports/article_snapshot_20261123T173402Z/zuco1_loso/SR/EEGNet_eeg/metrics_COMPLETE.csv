@@ -1,0 +1,2 @@
+task,model,role,source,representation,accuracy,f1_weighted,cohen_kappa,entropy_mean_nats,entropy_std_subjects_nats,balanced_accuracy,auc,f1_fast,correct_subjects,n_subjects,baseline_balanced_accuracy,confusion_matrix,previous_BA,previous_auc,delta_BA
+SR,EEGNet,additional_model,eeg,whole_sentence_all_physical_windows,0.3333333333333333,0.3333333333333333,-0.33333333333333326,0.6092708769813252,0.19647414475496677,0.3333333333333333,0.27777777777777773,0.3333333333333333,4,12,0.5,"[[2, 4], [4, 2]]",0.5,0.4722222222222222,-0.16666666666666669

@@ -1,0 +1,36 @@
+{
+  "driver_sha256": "9580084fb8d9b028defa23e9f0b748bf7ac252d0409f02dc06fe57da8a028a82",
+  "engine_sha256": "0754f394b4a272b15d82d4e9c9fc1e3786a4cc0b3dfdf7bdbb7f60e3f2729f3a",
+  "model_sources": {
+    "models/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "models/benchmark_registry.py": "f9bae2dbca9714547ffccbdae984d965c99aa090d9eb4c84c4270e12d4142b3a",
+    "models/brainformer.py": "9d323ae6e08964757d403765280df92f12f786952679d858dc19e9ce5844a423",
+    "models/gnn.py": "516fe039756864614f5b108186d73a885fbb902f93fb9dc86ce1c91fd59994ec",
+    "models/gnn_v2.py": "0a0ea55498a14fa6903c82c126032c29e87c6cccc4eba6892f4af1b4947a2fa6",
+    "models/gnn_v3.py": "8b9db551fe59dfffb62d0c1c90830411240e82cebeb10f4ca90e7228ea02efeb",
+    "models/gnn_v4.py": "ec6e7ff0d642848db319b1d229a407ad12d8dfade31583dc011ce8325c93f5f0",
+    "models/gradient_reversal.py": "6a985a3ed6cca9522e2288c8daeb7ad6d4039e5de9a64d74862a311314c4e9e0",
+    "models/graph_utils.py": "27a255d2af9b00eb9133680c503bf1aae4a5bf5b384ed1dc85cc315aa5480ca0",
+    "models/kan.py": "5d7ddc1069b169f56f9e2728e5c5a70d829a656250fd3486ed744a289b98a37c",
+    "models/model_single_fixation.py": "9497b5105cea060b3c30b1fd4435dfb61ae9401ab1efee6874db8babf50fbc6b",
+    "models/tcformer.py": "8203570f543a87149a46a42ecef3b8020f81572a05895b2330a7ec1bdcc4866e",
+    "tcformer/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tcformer/tcformer.py": "8203570f543a87149a46a42ecef3b8020f81572a05895b2330a7ec1bdcc4866e"
+  },
+  "registry_sha256": "f9bae2dbca9714547ffccbdae984d965c99aa090d9eb4c84c4270e12d4142b3a",
+  "graph_sha256": "68da539c8e094411ee0abad5c9e0ac49ce668d2e3bc593e607a8c790996c1fbf",
+  "models": [
+    "EEGNet",
+    "EEGConformer",
+    "EEGGCN",
+    "EEG_GCN",
+    "EEG_GCN_v2",
+    "EEG_GCN_v3",
+    "EEG_GCN_v4",
+    "BrainFormer",
+    "TCFormer"
+  ],
+  "batch_size": 16,
+  "epoch_cap": 100,
+  "note": "Exact same engine/protocol as pilot; frozen previous EEG inner-selected LR/epochs"
+}

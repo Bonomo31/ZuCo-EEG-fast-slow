@@ -1,0 +1,15 @@
+{
+  "pilot_protocol_sha256": "fc824dd9521aa48c6a13f457f0dd2338f7cb000f86d2bcfe022163d3df91b129",
+  "original_config_sha256": "dc1b72cd8a9b1afa4ea011830e5248431bff9fdf7300d9f0cd9ac96ac9d6e0e6",
+  "previous_predictions_sha256": {
+    "EEGNet": "daed850bb717dbbc42b7b65b268026de5de11dc1e60d3b755c5577e9fd9a68de",
+    "EEGConformer": "8774985f737e5ec8e198649c7aa09256669b24d543f3fa543ff549e56b0c18ed",
+    "EEGGCN": "10f28aad2b66e3f796b214ad4e068fd8ec3274d9c5695b966410717176105f65",
+    "EEG_GCN": "4ef77c75fdaf01f1c01df367754db13bc1acc65ffa2e3f23374c188e026b860f",
+    "EEG_GCN_v2": "2823752707454bc4baba7a0df68eff351ec8ffc63372cea40d76bc2f386a9ba7",
+    "EEG_GCN_v3": "a0a6e23fa88c41e7e4152f352df7ad68ac2ddf637e6057da23d4e0b3ffde41c1",
+    "EEG_GCN_v4": "39f9749346b838e106681fcd0bff29fb1ca36feb4e3692ae56047635b5429c14",
+    "BrainFormer": "11fdd159a1b3f7ce574ddd560c27dc14902c92af7137612d0bac69e43372941a",
+    "TCFormer": "c463b712ed280602f111aed5261751cb28af24ec2c28315de07e15407aa3931a"
+  }
+}

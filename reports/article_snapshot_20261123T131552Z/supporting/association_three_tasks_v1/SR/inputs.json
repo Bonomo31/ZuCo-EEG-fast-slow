@@ -1,0 +1,21 @@
+{
+  "files": {
+    "runs/three_tasks_SR_v1/data_config.json": "dc1b72cd8a9b1afa4ea011830e5248431bff9fdf7300d9f0cd9ac96ac9d6e0e6",
+    "runs/three_tasks_SR_v1/manifest.csv": "69cb5c3c8753011e6114158844511a0a0f140b006597e2cb7dc05a39223c70e1",
+    "runs/three_tasks_SR_v1/reader_profiles.csv": "e07bac95bf095edd043f81b22791f4049d2a9d6f66cdbaec656c933fdf3faac5",
+    "runs/three_tasks_SR_v1/whole_reading/reader_features.csv": "27dfdf4bae6d409a2585e45225dceac6104a207a7e5eea13e5ee4400cd1d7a78",
+    "runs/three_tasks_SR_v1/whole_reading/reader_features.sha256": "29433fbcef8e862574eb6e71c32226ecc8b30df4f236a44c8439a0b7e9d783d4",
+    "runs/three_tasks_SR_v1/inputs/ZAB.npz": "9e5165e338e36ad49696ba57f1eb8e951b68c3f61e087c2ebe03cf43851d400c",
+    "runs/three_tasks_SR_v1/inputs/ZDM.npz": "4227a60feeb77c8c020c0ff5dd35789db8f0d9a2cf62d2b1db072776aabe0465",
+    "runs/three_tasks_SR_v1/inputs/ZDN.npz": "fc1638ed401be4cd886844a54f4ee07bef956eea6bc931bd25e24f8bffe37c7d",
+    "runs/three_tasks_SR_v1/inputs/ZGW.npz": "189ad4f8420be1a08ab9519e5e854dd02e44fd6f9e4fbe8587fca4c0c09a733c",
+    "runs/three_tasks_SR_v1/inputs/ZJM.npz": "f81851f46d5fb62fe646765d3ccc8accee8e17750c1b0159345db7ddb6796ac5",
+    "runs/three_tasks_SR_v1/inputs/ZJN.npz": "6bac6d7eec7d368ff8918ba957ddc9133b618926447dffdf6efd449a81b11a67",
+    "runs/three_tasks_SR_v1/inputs/ZJS.npz": "33fdcdf594d251ae4dd955105b907d6fee4f9670acd2d6f30acbd558b7bc1e32",
+    "runs/three_tasks_SR_v1/inputs/ZKB.npz": "c33beabb1bccac8c1a412521f2a352ca657ae4101a325eed5f0b3f10c03f81bb",
+    "runs/three_tasks_SR_v1/inputs/ZKH.npz": "fc22b7e4f30ec10d759efd49a85ed3e29f4e2e165283c1933593c9485ec1c23c",
+    "runs/three_tasks_SR_v1/inputs/ZKW.npz": "5de1fbe103c3766dd685e2e15cb87247956529928db743948cd873d2a100f263",
+    "runs/three_tasks_SR_v1/inputs/ZMG.npz": "6fa198fbaca726ec823e62b76c824bdc9e310ecbebe1482a7d1c5078f466acc6",
+    "runs/three_tasks_SR_v1/inputs/ZPH.npz": "7100faba654330221336789a8a034fa566538244cc82df995b70d863b2fd77f3"
+  }
+}

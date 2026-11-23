@@ -1,0 +1,10 @@
+model,status,parameters,reason
+EEGNet,ready,3010,
+EEGConformer,ready,566226,
+EEGGCN,ready,21986,
+EEG_GCN,ready,26530,
+EEG_GCN_v2,ready,1443854,
+EEG_GCN_v3,ready,1173723,
+EEG_GCN_v4,ready,12332975,
+BrainFormer,ready,320138,
+TCFormer,ready,129188,

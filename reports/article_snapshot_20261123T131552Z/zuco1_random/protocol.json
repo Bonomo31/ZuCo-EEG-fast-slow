@@ -1,0 +1,63 @@
+{
+  "dataset": "ZuCo1.0",
+  "script_sha256": "a343d95511c97964d4c462b23cdc903b8fe7af48b7397bcabd15739a761ab953",
+  "engine_sha256": "42c7de0eb9ff6b53c399db2be12758e2ce9f5caf8a167c9e50fde634e1ac23a2",
+  "common_sha256": "9d562b0379b91fadb00b5ae0f6ea9a0f8166f8503df1cea9ed8b29d528fb3506",
+  "model_sources": {
+    "models/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "models/benchmark_registry.py": "f9bae2dbca9714547ffccbdae984d965c99aa090d9eb4c84c4270e12d4142b3a",
+    "models/brainformer.py": "9d323ae6e08964757d403765280df92f12f786952679d858dc19e9ce5844a423",
+    "models/gnn.py": "516fe039756864614f5b108186d73a885fbb902f93fb9dc86ce1c91fd59994ec",
+    "models/gnn_v2.py": "0a0ea55498a14fa6903c82c126032c29e87c6cccc4eba6892f4af1b4947a2fa6",
+    "models/gnn_v3.py": "8b9db551fe59dfffb62d0c1c90830411240e82cebeb10f4ca90e7228ea02efeb",
+    "models/gnn_v4.py": "ec6e7ff0d642848db319b1d229a407ad12d8dfade31583dc011ce8325c93f5f0",
+    "models/gradient_reversal.py": "6a985a3ed6cca9522e2288c8daeb7ad6d4039e5de9a64d74862a311314c4e9e0",
+    "models/graph_utils.py": "27a255d2af9b00eb9133680c503bf1aae4a5bf5b384ed1dc85cc315aa5480ca0",
+    "models/kan.py": "5d7ddc1069b169f56f9e2728e5c5a70d829a656250fd3486ed744a289b98a37c",
+    "models/model_single_fixation.py": "9497b5105cea060b3c30b1fd4435dfb61ae9401ab1efee6874db8babf50fbc6b",
+    "models/tcformer.py": "8203570f543a87149a46a42ecef3b8020f81572a05895b2330a7ec1bdcc4866e",
+    "tcformer/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tcformer/tcformer.py": "8203570f543a87149a46a42ecef3b8020f81572a05895b2330a7ec1bdcc4866e"
+  },
+  "metrics_sha256": "d2ec2ff50112deb9351f611a260220e87eb894d6a5ae6130c1be62e0838a2ae5",
+  "input_run": "/home/giuseppe_bonomo/DATASET/Zuco-fast-slow-main/runs/whole_sentence_pilot_v1",
+  "loso_summary": "/home/giuseppe_bonomo/DATASET/Zuco-fast-slow-main/runs/whole_sentence_all_models_v1/comparison_COMPLETE_MODELS.csv",
+  "tasks": [
+    "SR",
+    "NR",
+    "TSR"
+  ],
+  "models": [
+    "EEGNet",
+    "EEGConformer",
+    "EEGGCN",
+    "EEG_GCN",
+    "EEG_GCN_v2",
+    "EEG_GCN_v3",
+    "EEG_GCN_v4",
+    "BrainFormer",
+    "TCFormer"
+  ],
+  "sources": [
+    "eeg",
+    "noise"
+  ],
+  "splits": 10,
+  "split_seed": 42,
+  "test_fraction": 0.3,
+  "inner_folds": 3,
+  "learning_rates": [
+    0.001,
+    0.0003
+  ],
+  "max_epochs": 100,
+  "patience": 15,
+  "seed": 42,
+  "batch_size": 16,
+  "inner_representation": "original two-window EEG per common sentence; outer-training people only",
+  "refit_representation": "whole-reading physical 0.5s windows, same engine as ZuCo2",
+  "hyperparameters": "inner EEG selection reused for paired EEG/noise refits",
+  "target": "fast >= median WPM of training people; cutoff may change between splits",
+  "aggregation": "mean windows per sentence then sentences per subject",
+  "inference": "descriptive repeated holdout, overlapping tests are not independent people"
+}

@@ -1,0 +1,7 @@
+MAT: frequenza ASSUNTA 500.0 Hz; durata=(campioni-1)/fs.
+Audit delle durate, non certificazione di qualita o sincronizzazione.
+File non leggibili elencati in errors.csv: non ignorarli.
+Testi ripetuti esclusi da tutte le intersezioni; manifest gia filtrati.
+word_count nei MAT: conteggio lessicale per spazi, non etichette WPM definitive.
+Stessa frase lunga abbastanza in tutti i soggetti: campione selezionato.
+Non scegliere la durata in base alla successiva accuracy.

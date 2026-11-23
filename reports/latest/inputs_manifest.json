@@ -1,0 +1,377 @@
+[
+  {
+    "file": "runs/all_models_NR_20261110T140420498297Z/EEGConformer/predictions_COMPLETE.csv",
+    "sha256": "712e8cd4da1d2543f4ba6cfe5e86ec542103e2529bfca83284c4cdc47816ef42",
+    "rows": 12
+  },
+  {
+    "file": "runs/all_models_NR_20261110T140420498297Z/EEGNet/predictions_COMPLETE.csv",
+    "sha256": "ecac8558f5e34c656c11664ec63267dfdc74d589b679eec72ea1ac23de2e41d5",
+    "rows": 12
+  },
+  {
+    "file": "runs/all_models_NR_20261110T142318774219Z/BrainFormer/predictions_COMPLETE.csv",
+    "sha256": "a928f9ef1348268465628e81390e86bb15d94ffd18a91a428d9b7cc851a1a07f",
+    "rows": 12
+  },
+  {
+    "file": "runs/all_models_NR_20261110T142318774219Z/EEGConformer/predictions_COMPLETE.csv",
+    "sha256": "712e8cd4da1d2543f4ba6cfe5e86ec542103e2529bfca83284c4cdc47816ef42",
+    "rows": 12
+  },
+  {
+    "file": "runs/all_models_NR_20261110T142318774219Z/EEGGCN/predictions_COMPLETE.csv",
+    "sha256": "8ea0471eed9c337822da72a6d56ddfa5b1cceacea018a7d8b35ff67d3a557278",
+    "rows": 12
+  },
+  {
+    "file": "runs/all_models_NR_20261110T142318774219Z/EEGNet/predictions_COMPLETE.csv",
+    "sha256": "ecac8558f5e34c656c11664ec63267dfdc74d589b679eec72ea1ac23de2e41d5",
+    "rows": 12
+  },
+  {
+    "file": "runs/all_models_NR_20261110T142318774219Z/EEG_GCN/predictions_COMPLETE.csv",
+    "sha256": "b82e0a3a46accf77e181a70125f9334808cb26bb9b0d62144fbce3ad8fdc1d84",
+    "rows": 12
+  },
+  {
+    "file": "runs/all_models_NR_20261110T142318774219Z/EEG_GCN_v2/predictions_COMPLETE.csv",
+    "sha256": "5ff2e1a2c6f46598347e383524d3bb6a530b93ff3f4d9b5d6c6572c686860ef3",
+    "rows": 12
+  },
+  {
+    "file": "runs/all_models_NR_20261110T142318774219Z/EEG_GCN_v3/predictions_COMPLETE.csv",
+    "sha256": "a58805b5fad3d65dc294adf136c086d154d9daeb552963e1820730c21bb998c7",
+    "rows": 12
+  },
+  {
+    "file": "runs/all_models_NR_20261110T142318774219Z/EEG_GCN_v4/predictions_COMPLETE.csv",
+    "sha256": "bfe733eda6da27d119a16f437bfed5f542c2eba7c2adc77fe44610c4bb50eeaa",
+    "rows": 12
+  },
+  {
+    "file": "runs/all_models_NR_20261110T142318774219Z/TCFormer/predictions_COMPLETE.csv",
+    "sha256": "07a50a580779a8856e75959934dd2946673af919ed41fe7d4bb2b1fcfbe3bc32",
+    "rows": 12
+  },
+  {
+    "file": "runs/nested_training_NR_20261110T145245963336Z/predictions_COMPLETE.csv",
+    "sha256": "c859c962af20dd07b304a7700c825849e771dbd8b3ed703522035cc43e7b5538",
+    "rows": 12
+  },
+  {
+    "file": "runs/nested_training_NR_20261111T071847127492Z/predictions_COMPLETE.csv",
+    "sha256": "c5fdde9205ffda85c345a6898d2ac90795f7ba94aa155592161fb97b6dd8f620",
+    "rows": 108
+  },
+  {
+    "file": "runs/physical_windows_NR_20261112T090200510415Z/classical_predictions.csv",
+    "sha256": "d95c6a58b75c993d634355dae7295a5189aef9d2bdc52c633a2731d6f1836339",
+    "rows": 24
+  },
+  {
+    "file": "runs/physical_windows_NR_20261112T090200510415Z/neural_eeg/predictions_COMPLETE.csv",
+    "sha256": "9da07f42c494efe64e2368690543c1693a991520762e00666a9ae206177ce038",
+    "rows": 12
+  },
+  {
+    "file": "runs/physical_windows_NR_20261112T090200510415Z/neural_noise/predictions_COMPLETE.csv",
+    "sha256": "f4b19033d2c031c0bbe890595d8d4fefd253466b498c8e7010a6b18b30bc8587",
+    "rows": 12
+  },
+  {
+    "file": "runs/physical_windows_SR_v1/neural_eeg/predictions_COMPLETE.csv",
+    "sha256": "848eb74bf375f67096a25d662fe0f27f27f138d51974e4ecf1ccc2d103fe4cda",
+    "rows": 12
+  },
+  {
+    "file": "runs/physical_windows_SR_v1/neural_noise/predictions_COMPLETE.csv",
+    "sha256": "911b63325d2c23ef211f6501fa5283535f67ee62e8e1b4cc46040b08901faab7",
+    "rows": 12
+  },
+  {
+    "file": "runs/three_tasks_NR_v1/BrainFormer_eeg/predictions_COMPLETE.csv",
+    "sha256": "5f3749d5da6df27c4275675087a95eaf6404c2fd05af58ed264d3fd22a9f05a5",
+    "rows": 12
+  },
+  {
+    "file": "runs/three_tasks_NR_v1/BrainFormer_noise/predictions_COMPLETE.csv",
+    "sha256": "f2416b4f4f1b57857fb4b94d55d20d0bbb4c071f3b991666573a14e4f1578a34",
+    "rows": 12
+  },
+  {
+    "file": "runs/three_tasks_NR_v1/EEGConformer_eeg/predictions_COMPLETE.csv",
+    "sha256": "3188bfc31b09100f79695bdd99a990f04005b30c8f00bd6764058196259b4378",
+    "rows": 12
+  },
+  {
+    "file": "runs/three_tasks_NR_v1/EEGConformer_noise/predictions_COMPLETE.csv",
+    "sha256": "503b47118ea2d3ff646cb2421f6fe2c942f0d4140029873a325aa25581aa8d55",
+    "rows": 12
+  },
+  {
+    "file": "runs/three_tasks_NR_v1/EEGGCN_eeg/predictions_COMPLETE.csv",
+    "sha256": "446fc4e3d20842c5bc7d6fba0af34282d2112570ab34c432b0bcf119a87fb52a",
+    "rows": 12
+  },
+  {
+    "file": "runs/three_tasks_NR_v1/EEGGCN_noise/predictions_COMPLETE.csv",
+    "sha256": "4c22011c9c6ce8ac9fe3a180cafcc888f7a7a9d46a0043d45a3814fb2b67935d",
+    "rows": 12
+  },
+  {
+    "file": "runs/three_tasks_NR_v1/EEGNet_eeg/predictions_COMPLETE.csv",
+    "sha256": "641bfb86f89e376ea5f7062d5be843853d9d18d83a07f21083b13b859a7ef2a3",
+    "rows": 12
+  },
+  {
+    "file": "runs/three_tasks_NR_v1/EEGNet_noise/predictions_COMPLETE.csv",
+    "sha256": "528cc36dfafefc94039bfcd3ebbadcd08bf38438d27ba1a114ca91c8e0aef2a8",
+    "rows": 12
+  },
+  {
+    "file": "runs/three_tasks_NR_v1/EEG_GCN_eeg/predictions_COMPLETE.csv",
+    "sha256": "9c0e5f699c8d0a895e03ca7bc75daadfc0008c8f9e8f43d8729ad729d5965560",
+    "rows": 12
+  },
+  {
+    "file": "runs/three_tasks_NR_v1/EEG_GCN_noise/predictions_COMPLETE.csv",
+    "sha256": "da3676ce3a087e528f4078f9778d2ef7a9e2dbbd1d681e71622b6a7bce4a4c2d",
+    "rows": 12
+  },
+  {
+    "file": "runs/three_tasks_NR_v1/EEG_GCN_v2_eeg/predictions_COMPLETE.csv",
+    "sha256": "0928653358d8ec1a7ef8f606d80379dada7e0a8b29b6dfe5183d82f5162bc9d6",
+    "rows": 12
+  },
+  {
+    "file": "runs/three_tasks_NR_v1/EEG_GCN_v2_noise/predictions_COMPLETE.csv",
+    "sha256": "4664a95f898f0dec4b4a5f22f574ffcb2be177f86588502029e8fbac1a7e9717",
+    "rows": 12
+  },
+  {
+    "file": "runs/three_tasks_NR_v1/EEG_GCN_v3_eeg/predictions_COMPLETE.csv",
+    "sha256": "c08caaa99b22a6eb2a979cb33adda52b55d026208c1a366534b68d7c8f37618c",
+    "rows": 12
+  },
+  {
+    "file": "runs/three_tasks_NR_v1/EEG_GCN_v3_noise/predictions_COMPLETE.csv",
+    "sha256": "d3a220846abb9139b2b4222a7929886fa5848a4e5792354ab8b6c0de5e9b9304",
+    "rows": 12
+  },
+  {
+    "file": "runs/three_tasks_NR_v1/EEG_GCN_v4_eeg/predictions_COMPLETE.csv",
+    "sha256": "3d5223067f02bbcafd835931612e654056cffdb885c556b50971e9828022ef35",
+    "rows": 12
+  },
+  {
+    "file": "runs/three_tasks_NR_v1/EEG_GCN_v4_noise/predictions_COMPLETE.csv",
+    "sha256": "1676995d4f7144cfd987026d1b762c060614acd9f4b29ecd1dcb330f59dcc821",
+    "rows": 12
+  },
+  {
+    "file": "runs/three_tasks_NR_v1/TCFormer_eeg/predictions_COMPLETE.csv",
+    "sha256": "ed35a07c7427317fb845d4b75bdf8a9d29909b110297e96dc9d69abf89c4140a",
+    "rows": 12
+  },
+  {
+    "file": "runs/three_tasks_NR_v1/TCFormer_noise/predictions_COMPLETE.csv",
+    "sha256": "7b0394bb816ed136f726edb457ebaf839f80b8d7a8de590c544f4561c43746e3",
+    "rows": 12
+  },
+  {
+    "file": "runs/three_tasks_NR_v1/whole_reading/predictions_COMPLETE.csv",
+    "sha256": "dff078a97235041cb4ed57a8e32633bdcc0aefa3989aae545c53a4f2e79b5e86",
+    "rows": 48
+  },
+  {
+    "file": "runs/three_tasks_SR_v1/BrainFormer_eeg/predictions_COMPLETE.csv",
+    "sha256": "11fdd159a1b3f7ce574ddd560c27dc14902c92af7137612d0bac69e43372941a",
+    "rows": 12
+  },
+  {
+    "file": "runs/three_tasks_SR_v1/BrainFormer_noise/predictions_COMPLETE.csv",
+    "sha256": "26d9efeb1f141e456cc8467411d96478ba8ca899a7aded3d5b5e759e1246685d",
+    "rows": 12
+  },
+  {
+    "file": "runs/three_tasks_SR_v1/EEGConformer_eeg/predictions_COMPLETE.csv",
+    "sha256": "8774985f737e5ec8e198649c7aa09256669b24d543f3fa543ff549e56b0c18ed",
+    "rows": 12
+  },
+  {
+    "file": "runs/three_tasks_SR_v1/EEGConformer_noise/predictions_COMPLETE.csv",
+    "sha256": "7e2824506a02b4d0a9682118465f8d9c32070c1c6caaa998980bbe16b3b00a2e",
+    "rows": 12
+  },
+  {
+    "file": "runs/three_tasks_SR_v1/EEGGCN_eeg/predictions_COMPLETE.csv",
+    "sha256": "10f28aad2b66e3f796b214ad4e068fd8ec3274d9c5695b966410717176105f65",
+    "rows": 12
+  },
+  {
+    "file": "runs/three_tasks_SR_v1/EEGGCN_noise/predictions_COMPLETE.csv",
+    "sha256": "c4a4a0533afa2bab17a4bbb2cb5ad12d2502e10c6a6595f5e7362399db0620f1",
+    "rows": 12
+  },
+  {
+    "file": "runs/three_tasks_SR_v1/EEGNet_eeg/predictions_COMPLETE.csv",
+    "sha256": "daed850bb717dbbc42b7b65b268026de5de11dc1e60d3b755c5577e9fd9a68de",
+    "rows": 12
+  },
+  {
+    "file": "runs/three_tasks_SR_v1/EEGNet_noise/predictions_COMPLETE.csv",
+    "sha256": "91ada2044bf0ac05dad49d7be1625a173ff27ea32b88f80b704e2ffcc01b0486",
+    "rows": 12
+  },
+  {
+    "file": "runs/three_tasks_SR_v1/EEG_GCN_eeg/predictions_COMPLETE.csv",
+    "sha256": "4ef77c75fdaf01f1c01df367754db13bc1acc65ffa2e3f23374c188e026b860f",
+    "rows": 12
+  },
+  {
+    "file": "runs/three_tasks_SR_v1/EEG_GCN_noise/predictions_COMPLETE.csv",
+    "sha256": "6f81475c2749ccacc4a77f83012aaedab886e96e866d65d65ef16cf23d8e6351",
+    "rows": 12
+  },
+  {
+    "file": "runs/three_tasks_SR_v1/EEG_GCN_v2_eeg/predictions_COMPLETE.csv",
+    "sha256": "2823752707454bc4baba7a0df68eff351ec8ffc63372cea40d76bc2f386a9ba7",
+    "rows": 12
+  },
+  {
+    "file": "runs/three_tasks_SR_v1/EEG_GCN_v2_noise/predictions_COMPLETE.csv",
+    "sha256": "4cb4b87f35f4291f1ef239e32dee755953131ac6c1c50679cac9555b320cb22e",
+    "rows": 12
+  },
+  {
+    "file": "runs/three_tasks_SR_v1/EEG_GCN_v3_eeg/predictions_COMPLETE.csv",
+    "sha256": "a0a6e23fa88c41e7e4152f352df7ad68ac2ddf637e6057da23d4e0b3ffde41c1",
+    "rows": 12
+  },
+  {
+    "file": "runs/three_tasks_SR_v1/EEG_GCN_v3_noise/predictions_COMPLETE.csv",
+    "sha256": "6fd46208c76bba1efea9faa8054c3c6afc70e2c709c013166f79f9b3e2fedb8e",
+    "rows": 12
+  },
+  {
+    "file": "runs/three_tasks_SR_v1/EEG_GCN_v4_eeg/predictions_COMPLETE.csv",
+    "sha256": "39f9749346b838e106681fcd0bff29fb1ca36feb4e3692ae56047635b5429c14",
+    "rows": 12
+  },
+  {
+    "file": "runs/three_tasks_SR_v1/EEG_GCN_v4_noise/predictions_COMPLETE.csv",
+    "sha256": "52b8ba8d5323286aa6ae65b14cd7527da08e5159f12d5265978c7670d1aed10c",
+    "rows": 12
+  },
+  {
+    "file": "runs/three_tasks_SR_v1/TCFormer_eeg/predictions_COMPLETE.csv",
+    "sha256": "c463b712ed280602f111aed5261751cb28af24ec2c28315de07e15407aa3931a",
+    "rows": 12
+  },
+  {
+    "file": "runs/three_tasks_SR_v1/TCFormer_noise/predictions_COMPLETE.csv",
+    "sha256": "5483e9651d2569d118e19b35d62aba6d037ee77740a1695150b07829117b0074",
+    "rows": 12
+  },
+  {
+    "file": "runs/three_tasks_SR_v1/whole_reading/predictions_COMPLETE.csv",
+    "sha256": "0b7aea0e72c5d6a8cc476226997c819870b0c8e39f341be095043916534e4bda",
+    "rows": 48
+  },
+  {
+    "file": "runs/three_tasks_TSR_v1/BrainFormer_eeg/predictions_COMPLETE.csv",
+    "sha256": "2d3ccd77119b817fb4e7b9371c63379f0b820851ea16e8e735d178a46102314f",
+    "rows": 12
+  },
+  {
+    "file": "runs/three_tasks_TSR_v1/BrainFormer_noise/predictions_COMPLETE.csv",
+    "sha256": "db4e670301b41a92176e4dc317cc7bd83d5f2c7840f792264684988ea9c40032",
+    "rows": 12
+  },
+  {
+    "file": "runs/three_tasks_TSR_v1/EEGConformer_eeg/predictions_COMPLETE.csv",
+    "sha256": "2981d6634d406850546b84082baeebe207a067236c85356a4c0342687e0bd436",
+    "rows": 12
+  },
+  {
+    "file": "runs/three_tasks_TSR_v1/EEGConformer_noise/predictions_COMPLETE.csv",
+    "sha256": "39dc9203348eee43b495848b5a3351d346478445bb4b7158ced1aa8f7cdda0e9",
+    "rows": 12
+  },
+  {
+    "file": "runs/three_tasks_TSR_v1/EEGGCN_eeg/predictions_COMPLETE.csv",
+    "sha256": "af1fc03407a4b995ed8c9129426cd236b2b83a965b8c65b0f289be2c01cb4d51",
+    "rows": 12
+  },
+  {
+    "file": "runs/three_tasks_TSR_v1/EEGGCN_noise/predictions_COMPLETE.csv",
+    "sha256": "04ccb1cdea3b9daf68862a1da3e4afeff7fc4b3676cb0fc39a5cbe66bdde7c36",
+    "rows": 12
+  },
+  {
+    "file": "runs/three_tasks_TSR_v1/EEGNet_eeg/predictions_COMPLETE.csv",
+    "sha256": "29879cf858c47248be0259f383b77d134ab41b02f36bb3744949a71856631c60",
+    "rows": 12
+  },
+  {
+    "file": "runs/three_tasks_TSR_v1/EEGNet_noise/predictions_COMPLETE.csv",
+    "sha256": "3dbf476dcd10a437cef5e4db3c4358eec0469699bfe38f075a4ee4e3355e4ca0",
+    "rows": 12
+  },
+  {
+    "file": "runs/three_tasks_TSR_v1/EEG_GCN_eeg/predictions_COMPLETE.csv",
+    "sha256": "9ad03ccd51ab013e6a398091fee4181133e17a6233e6e73d77334b8b2602608c",
+    "rows": 12
+  },
+  {
+    "file": "runs/three_tasks_TSR_v1/EEG_GCN_noise/predictions_COMPLETE.csv",
+    "sha256": "60fc097fe8a1a03b5b5505c48667adae7622e1bb62b08d95b19d4cbbc5db446f",
+    "rows": 12
+  },
+  {
+    "file": "runs/three_tasks_TSR_v1/EEG_GCN_v2_eeg/predictions_COMPLETE.csv",
+    "sha256": "b168cac2215177d3c68ad709161c63fcb20f94fe6bfdf078c7df5427bfe0fbcc",
+    "rows": 12
+  },
+  {
+    "file": "runs/three_tasks_TSR_v1/EEG_GCN_v2_noise/predictions_COMPLETE.csv",
+    "sha256": "23909647b7438b15d3fe5911fb3e653b3af6e8565a6fadae2a75772080300a3f",
+    "rows": 12
+  },
+  {
+    "file": "runs/three_tasks_TSR_v1/EEG_GCN_v3_eeg/predictions_COMPLETE.csv",
+    "sha256": "67eebc8205d5dd1c834d836906d1164b9a573b89816835650aa9980b795bcded",
+    "rows": 12
+  },
+  {
+    "file": "runs/three_tasks_TSR_v1/EEG_GCN_v3_noise/predictions_COMPLETE.csv",
+    "sha256": "a9d33e586306b512a1989d721fe7b2fc57cd3f9d799f4089b9ddfdc58b16ba82",
+    "rows": 12
+  },
+  {
+    "file": "runs/three_tasks_TSR_v1/EEG_GCN_v4_eeg/predictions_COMPLETE.csv",
+    "sha256": "b2d371cd5d292e39e8c37ba93d1c6d725bea758da2dda78619ebe0d45f70a82c",
+    "rows": 12
+  },
+  {
+    "file": "runs/three_tasks_TSR_v1/EEG_GCN_v4_noise/predictions_COMPLETE.csv",
+    "sha256": "8aedbf1dfb93e7729ce583dadab015e1a3c7c5700e3229f505857881962c40c4",
+    "rows": 12
+  },
+  {
+    "file": "runs/three_tasks_TSR_v1/TCFormer_eeg/predictions_COMPLETE.csv",
+    "sha256": "170c38310b9642a6d4ceff8a233953699d75a3509b79ca0527c8f047e31c062e",
+    "rows": 12
+  },
+  {
+    "file": "runs/three_tasks_TSR_v1/TCFormer_noise/predictions_COMPLETE.csv",
+    "sha256": "16c2ce0bd0bf6277ab5d4a3b750c0f5a05b9ecaaab610a4f72439ca9d3093766",
+    "rows": 12
+  },
+  {
+    "file": "runs/three_tasks_TSR_v1/whole_reading/predictions_COMPLETE.csv",
+    "sha256": "17715347ddb5bae6ccdc54d5a822904a437fbed939320e7cb7381837f143e9ef",
+    "rows": 48
+  }
+]

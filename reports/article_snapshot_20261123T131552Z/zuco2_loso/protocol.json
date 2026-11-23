@@ -1,0 +1,166 @@
+{
+  "dataset": "ZuCo2.0 OSF 2urht",
+  "script_sha256": "42c7de0eb9ff6b53c399db2be12758e2ce9f5caf8a167c9e50fde634e1ac23a2",
+  "models_sha256": {
+    "models/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "models/benchmark_registry.py": "f9bae2dbca9714547ffccbdae984d965c99aa090d9eb4c84c4270e12d4142b3a",
+    "models/brainformer.py": "9d323ae6e08964757d403765280df92f12f786952679d858dc19e9ce5844a423",
+    "models/gnn.py": "516fe039756864614f5b108186d73a885fbb902f93fb9dc86ce1c91fd59994ec",
+    "models/gnn_v2.py": "0a0ea55498a14fa6903c82c126032c29e87c6cccc4eba6892f4af1b4947a2fa6",
+    "models/gnn_v3.py": "8b9db551fe59dfffb62d0c1c90830411240e82cebeb10f4ca90e7228ea02efeb",
+    "models/gnn_v4.py": "ec6e7ff0d642848db319b1d229a407ad12d8dfade31583dc011ce8325c93f5f0",
+    "models/gradient_reversal.py": "6a985a3ed6cca9522e2288c8daeb7ad6d4039e5de9a64d74862a311314c4e9e0",
+    "models/graph_utils.py": "27a255d2af9b00eb9133680c503bf1aae4a5bf5b384ed1dc85cc315aa5480ca0",
+    "models/kan.py": "5d7ddc1069b169f56f9e2728e5c5a70d829a656250fd3486ed744a289b98a37c",
+    "models/model_single_fixation.py": "9497b5105cea060b3c30b1fd4435dfb61ae9401ab1efee6874db8babf50fbc6b",
+    "models/tcformer.py": "8203570f543a87149a46a42ecef3b8020f81572a05895b2330a7ec1bdcc4866e",
+    "tcformer/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tcformer/tcformer.py": "8203570f543a87149a46a42ecef3b8020f81572a05895b2330a7ec1bdcc4866e"
+  },
+  "registry_sha256": "f9bae2dbca9714547ffccbdae984d965c99aa090d9eb4c84c4270e12d4142b3a",
+  "metadata_helper_sha256": "e24e1b41e26ec2ba9b4ac6add9325fbd5a352bdf251ea23e4d29e7ce5f665f44",
+  "metrics_helper_sha256": "d2ec2ff50112deb9351f611a260220e87eb894d6a5ae6130c1be62e0838a2ae5",
+  "reference_sha256": "b6c464e757a8c420e275af284b89ae41d81a656cbafc7786018c715a3fbb03c6",
+  "frozen_parameters": [
+    {
+      "task": "NR",
+      "model": "EEGNet",
+      "learning_rate_selected": 0.0003,
+      "epochs_selected": 5
+    },
+    {
+      "task": "NR",
+      "model": "EEGConformer",
+      "learning_rate_selected": 0.001,
+      "epochs_selected": 7
+    },
+    {
+      "task": "NR",
+      "model": "EEGGCN",
+      "learning_rate_selected": 0.001,
+      "epochs_selected": 10
+    },
+    {
+      "task": "NR",
+      "model": "EEG_GCN",
+      "learning_rate_selected": 0.0003,
+      "epochs_selected": 2
+    },
+    {
+      "task": "NR",
+      "model": "EEG_GCN_v2",
+      "learning_rate_selected": 0.001,
+      "epochs_selected": 11
+    },
+    {
+      "task": "NR",
+      "model": "EEG_GCN_v3",
+      "learning_rate_selected": 0.001,
+      "epochs_selected": 5
+    },
+    {
+      "task": "NR",
+      "model": "EEG_GCN_v4",
+      "learning_rate_selected": 0.0003,
+      "epochs_selected": 9
+    },
+    {
+      "task": "NR",
+      "model": "BrainFormer",
+      "learning_rate_selected": 0.001,
+      "epochs_selected": 11
+    },
+    {
+      "task": "NR",
+      "model": "TCFormer",
+      "learning_rate_selected": 0.0003,
+      "epochs_selected": 2
+    },
+    {
+      "task": "TSR",
+      "model": "EEGNet",
+      "learning_rate_selected": 0.0003,
+      "epochs_selected": 3
+    },
+    {
+      "task": "TSR",
+      "model": "EEGConformer",
+      "learning_rate_selected": 0.001,
+      "epochs_selected": 6
+    },
+    {
+      "task": "TSR",
+      "model": "EEGGCN",
+      "learning_rate_selected": 0.001,
+      "epochs_selected": 3
+    },
+    {
+      "task": "TSR",
+      "model": "EEG_GCN",
+      "learning_rate_selected": 0.0003,
+      "epochs_selected": 4
+    },
+    {
+      "task": "TSR",
+      "model": "EEG_GCN_v2",
+      "learning_rate_selected": 0.001,
+      "epochs_selected": 2
+    },
+    {
+      "task": "TSR",
+      "model": "EEG_GCN_v3",
+      "learning_rate_selected": 0.001,
+      "epochs_selected": 19
+    },
+    {
+      "task": "TSR",
+      "model": "EEG_GCN_v4",
+      "learning_rate_selected": 0.0003,
+      "epochs_selected": 8
+    },
+    {
+      "task": "TSR",
+      "model": "BrainFormer",
+      "learning_rate_selected": 0.001,
+      "epochs_selected": 6
+    },
+    {
+      "task": "TSR",
+      "model": "TCFormer",
+      "learning_rate_selected": 0.0003,
+      "epochs_selected": 4
+    }
+  ],
+  "tasks": [
+    "NR",
+    "TSR"
+  ],
+  "models": [
+    "EEGNet",
+    "EEGConformer",
+    "EEGGCN",
+    "EEG_GCN",
+    "EEG_GCN_v2",
+    "EEG_GCN_v3",
+    "EEG_GCN_v4",
+    "BrainFormer",
+    "TCFormer"
+  ],
+  "sources": [
+    "eeg",
+    "noise"
+  ],
+  "target": "reader fast >= median WPM of outer-training readers",
+  "validation": "LOSO",
+  "fs": 500,
+  "samples": 250,
+  "filter": [
+    1,
+    45
+  ],
+  "batch_size": 16,
+  "seed": 42,
+  "aggregation": "mean probabilities per sentence then reader",
+  "hyperparameters": "per task/model modal ZuCo1 inner-selected LR; median epochs among folds choosing that LR; tie smaller LR",
+  "optimization": "all windows; class/reader/sentence balanced loss; same updates/epoch as two-window engine"
+}
