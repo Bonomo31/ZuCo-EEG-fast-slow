@@ -35,7 +35,6 @@ ZuCo2.0/
 *.zuco.part.json
 
 # Esperimenti, archivio, log e pesi
-/runs/
 /archive/
 wandb/
 lightning_logs/
@@ -53,3 +52,20 @@ lightning_logs/
 *.csv
 !/metadata/**/*.csv
 !/reports/**/*.csv
+
+# BEGIN SELECTED RUN CSV
+# Esclude tutto dentro runs, poi riapre soltanto i CSV selezionati.
+/runs/**
+!/runs/**/
+!/runs/whole_sentence_all_models_v1/**/*.csv
+!/runs/whole_sentence_pilot_v1/**/*.csv
+!/runs/three_tasks_SR_v1/**/*.csv
+!/runs/three_tasks_NR_v1/**/*.csv
+!/runs/three_tasks_TSR_v1/**/*.csv
+!/runs/zuco1_random_subject_splits_v1/**/*.csv
+!/runs/zuco2_whole_reading_v2/**/*.csv
+!/runs/zuco2_random_subject_splits_v1/**/*.csv
+!/runs/ratiowavenet_rdwt_zuco_v1/**/*.csv
+# Inventari temporanei: non sono risultati scientifici.
+/docs/git_inventory/
+# END SELECTED RUN CSV
