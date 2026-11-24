@@ -1,2 +1,0 @@
-task,model,source,accuracy,f1_weighted,cohen_kappa,entropy_mean_nats,entropy_std_subjects_nats,balanced_accuracy,auc,f1_fast,correct_subjects,n_subjects,baseline_balanced_accuracy,confusion_matrix
-TSR,BrainFormer,noise,0.5,0.49845201238390086,0.0,0.6874669559249739,0.006102492634544583,0.5,0.43209876543209874,0.47058823529411764,9,18,0.5,"[[5, 4], [5, 4]]"

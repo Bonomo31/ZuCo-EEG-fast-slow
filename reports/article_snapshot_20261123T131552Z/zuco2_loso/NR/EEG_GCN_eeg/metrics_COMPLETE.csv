@@ -1,2 +1,0 @@
-task,model,source,accuracy,f1_weighted,cohen_kappa,entropy_mean_nats,entropy_std_subjects_nats,balanced_accuracy,auc,f1_fast,correct_subjects,n_subjects,baseline_balanced_accuracy,confusion_matrix
-NR,EEG_GCN,eeg,0.5555555555555556,0.5555555555555556,0.11111111111111116,0.6663908497083859,0.04652493101084576,0.5555555555555556,0.5432098765432098,0.5555555555555556,10,18,0.5,"[[5, 4], [4, 5]]"
