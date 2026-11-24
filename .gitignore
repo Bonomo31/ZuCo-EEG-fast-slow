@@ -70,3 +70,4 @@ lightning_logs/
 /docs/git_inventory/
 # END SELECTED RUN CSV
 reports/
+docs/
