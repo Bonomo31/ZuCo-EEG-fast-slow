@@ -71,3 +71,6 @@ lightning_logs/
 # END SELECTED RUN CSV
 reports/
 docs/
+
+data/
+Preprocessed_EEG_SEED/
