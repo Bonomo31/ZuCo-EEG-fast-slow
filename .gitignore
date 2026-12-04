@@ -69,7 +69,6 @@ lightning_logs/
 # Inventari temporanei: non sono risultati scientifici.
 /docs/git_inventory/
 # END SELECTED RUN CSV
-reports/
 docs/
 
 data/
