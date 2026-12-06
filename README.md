@@ -221,4 +221,3 @@ python run_ratiowavenet_rdwt_zuco.py --help
 
 Repeated splits reuse the same readers and clinical refits reuse the same target participants. Window count is linked to the pace target, and scalp and eye-tracking controls leave signal origin unresolved. Cross-release transfer is weak, and the same clinical endpoint can rank differently under different supervision and referencing settings. These dependencies matter when interpreting any individual benchmark or transfer score.
 
-If you use this work, cite the manuscript by Bonomo, Siino, Arnau González, and Rosso, *Learning EEG Representations of Reading Pace: Generalisation and Frozen Cross-Task Transfer*, and the original releases of the datasets you use.
